@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Victor Sir! 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+    
+    <!-- Audio Player -->
+    <div class="audio-controls">
+        <audio id="birthday-song" loop preload="auto">
+            <source src="assets/song.mp3" type="audio/mpeg">
+            <source src="assets/song.wav" type="audio/wav">
+            <source src="assets/song.ogg" type="audio/ogg">
+            <!-- Multiple formats for better compatibility -->
+        </audio>
+        <button id="audio-toggle" class="audio-btn">🎵</button>
+        <div class="volume-control">
+            <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.7">
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="birthday-header">
+            <div class="birthday-title">
+                <h1 class="glowing-text">🎂 Happy Birthday! 🎂</h1>
+                <h2 class="name-highlight">Victor Sir<br><span class="real-name">(Jaspreet Singh)</span></h2>
+            </div>
+        </header>
+
+        <!-- Image Slideshow -->
+        <section class="image-gallery">
+            <div class="slideshow-container">
+                <div class="slide active">
+                    <img src="assets/1.jpg" alt="Victor Sir - Photo 1" class="slide-image">
+                </div>
+                <div class="slide">
+                    <img src="assets/photo_2025-08-01_21-48-19.jpg" alt="Victor Sir - Photo 2" class="slide-image">
+                </div>
+                
+                <!-- Navigation arrows -->
+                <button class="slide-nav prev" onclick="changeSlide(-1)">❮</button>
+                <button class="slide-nav next" onclick="changeSlide(1)">❯</button>
+                
+                <!-- Slide indicators -->
+                <div class="slide-indicators">
+                    <span class="indicator active" onclick="currentSlide(1)"></span>
+                    <span class="indicator" onclick="currentSlide(2)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Birthday Message -->
+        <section class="birthday-message">
+            <div class="message-card">
+                <div class="message-content">
+                    <p class="main-message">
+                        "Happy Birthday Victor Sir (Jaspreet Singh)!<br>
+                        Thank you for your endless support, kindness, and belief in me.<br>
+                        You made a lasting difference in my life — I'll always be grateful.<br>
+                        Wishing you joy, good health, and success always!"
+                    </p>
+                    
+                    <div class="tribute-section">
+                        <h3>💼 My Amazing Boss at Varstar Alliance</h3>
+                        <p class="tenure">(August 2022 – February 1, 2024)</p>
+                        
+                        <div class="appreciation-points">
+                            <div class="point">
+                                <span class="icon">💰</span>
+                                <span>Supported me financially during graduation</span>
+                            </div>
+                            <div class="point">
+                                <span class="icon">🤗</span>
+                                <span>Forgave my mistakes with kindness</span>
+                            </div>
+                            <div class="point">
+                                <span class="icon">🌟</span>
+                                <span>Constantly motivated and believed in me</span>
+                            </div>
+                            <div class="point">
+                                <span class="icon">👨‍🏫</span>
+                                <span>More than a manager — a true mentor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="birthday-footer">
+            <div class="signature">
+                <p>With love and gratitude,</p>
+                <h3 class="sender-name">🎉 From GAGANDEEP 🎉</h3>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating Birthday Elements -->
+    <div class="floating-elements">
+        <div class="floating-emoji">🎂</div>
+        <div class="floating-emoji">🎉</div>
+        <div class="floating-emoji">🎈</div>
+        <div class="floating-emoji">⭐</div>
+        <div class="floating-emoji">🎊</div>
+        <div class="floating-emoji">💝</div>
+        <div class="floating-emoji">🌟</div>
+        <div class="floating-emoji">🎵</div>
+    </div>
+
+    <!-- Background Particles -->
+    <div class="particle-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
